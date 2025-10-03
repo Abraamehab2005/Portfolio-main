@@ -1,0 +1,93 @@
+{
+  "personal_info": {
+    "name": "Ebraam Ehab Naim",
+    "title": "Flutter Developer | Cross-Platform Mobile Applications",
+    "profile_image": "assets/profile/WhatsApp Image 2025-09-18 at 23.03.43_d4dbbec3.jpg",
+    "location": "AlFayoum, Egypt",
+    "contact": {
+      "phone": "+20 1270353652",
+      "email": "ibraamehab2005@gmail.com"
+    },
+    "social_links": [
+      {
+        "platform": "GitHub",
+        "url": "https://github.com/Abraamehab2005"
+      }
+    ],
+    "cv_download": "assets/downloads/Ebraam-Ehab-Naeem-FlowCV-Resume-20250913.pdf",
+    "about_me": "A Flutter Developer with +1 years of experience building high-performance cross-platform mobile applications. Proficient in state management, Firebase integration, and applying clean architecture principles. Committed to delivering intuitive user experiences and collaborating effectively to achieve project goals."
+  },
+  "stats": {
+    "projects": 3,
+    "experience": 2,
+    "customers": 4
+  },
+  "skills": {
+    "soft_skills": [
+      "Collaborative",
+      "Strong Communicator",
+      "Time Management",
+      "Analytical",
+      "Adaptable",
+      "Proactive",
+      "Detail-Oriented",
+      "Critical Thinker"
+    ],
+    "technical_skills": [
+      "Flutter & Dart",
+      "Bloc, Provider, Riverpod",
+      "REST APIs, Firebase, SQLite",
+      "Responsive UI & Custom Widgets",
+      "Clean Architecture & MVVM",
+      "OOP & SOLID Principles",
+      "Git & Version Control",
+      "Testing & Debugging"
+    ]
+  },
+  "education": [
+    {
+      "degree": "Faculty of Computer Science",
+      "institution": "Egyptian E-Learning University",
+      "date_range": "2023 - 2027"
+    }
+  ],
+  "experience": [
+    {
+      "title": "Remote Flutter Developer",
+      "company": "موقع خمسات",
+      "location": "Remote",
+      "date_range": "October 2024",
+      "description_points": [
+        "Developed Imtyaze, an educational platform for online learning.",
+        "Applied Clean Architecture and Riverpod for state management.",
+        "Enhanced UI/UX for a seamless user experience."
+      ]
+    },
+    {
+      "title": "Summer Trainee",
+      "company": "ITI",
+      "location": "AlFayoum, Egypt",
+      "date_range": "August 2025",
+      "description_points": [
+        "Completed training in mobile application design.",
+        "Built an educational Flutter app (Sm3ly) with Firebase Authentication.",
+        "Applied MVVM architecture and Firebase integration."
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "name": "ChatApp",
+      "cover_image": "assets/covers/WhatsApp Image 2025-10-03 at 15.08.10_85d5d599.jpg",
+      "short_description": "An e-learning platform with video courses, exams, and progress tracking.",
+      "technologies_used": ["Flutter", "Riverpod", "GoRouter", "Firebase", "Dio"]
+    },
+    {
+      "name": "WeatherApp",
+      "cover_image": "assets/covers/WhatsApp Image 2025-10-03 at 15.21.40_037242cc.jpg",
+      "short_description": "Cross-platform Islamic app with Quran, Hadith, Azkar, and chatbot.",
+      "technologies_used": ["Flutter", "Bloc", "Provider", "Dio", "GoRouter"]
+    }
+    
+  ]
+}
